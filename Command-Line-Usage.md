@@ -19,4 +19,4 @@ Watches a file or a folder __not__ recursively
 ## Clean
 usage: ```tea clean input```
 
-Cleans the workspace, removing all PHP files
+Cleans the workspace, removing all PHP files if there's a ```.tea``` file with the same name.
