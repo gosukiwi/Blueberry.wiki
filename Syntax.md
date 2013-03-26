@@ -213,3 +213,22 @@ class B < A
   # Class B extends from A
 end
 ```
+
+### By Reference 
+
+In PHP you can define that a variable is a reference to another by using 
+```&```, in Iced Tea, it's the same
+
+```
+a &= b # a is a reference to b
+
+def myFunc(&a)
+ # a is passed by reference and the value will be modified outside the function
+ a = a + 1
+end
+
+num = 1
+myFunc(num)
+# num is now 2
+```
+
