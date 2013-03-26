@@ -6,7 +6,7 @@ If you use Windows it's just a setup file, if Linux, building from source is sup
 ## Using npm
 Once node is installed you can use [npm](https://npmjs.org/) to install Iced Tea by doing
 
-```npm install IcedTea```
+```npm install -g IcedTea```
 
 ## Without npm
 If you don't want to use npm simply download the [latest version](https://github.com/gosukiwi/IcedTea/archive/master.zip) or clone it ```git clone git://github.com/gosukiwi/IcedTea.git```. Once you've got the source code, you can compile by doing ```bin/tea compile myFolder```.
