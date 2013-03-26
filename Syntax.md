@@ -1,4 +1,14 @@
-### Conditionals
+## Comments
+Comments in Iced Tea can be one liners and multiline
+
+```
+# this is a single line comment
+/* this
+is a multiline
+comment */
+```
+
+## Conditionals
 
 ```
 if age > 18 and age < 99
@@ -25,7 +35,7 @@ switch someVariable
 end
 ```
 
-### Boolean Not
+## Boolean Not
 
 To apply a boolean not operation, use the ```not``` keyword
 
@@ -37,13 +47,13 @@ end
 myValue = not myVariable
 ```
 
-### Ternary Operator
+## Ternary Operator
 
 ```
 title = age > 18 ? "Mister" : "Boy"
 ```
 
-### Default Value
+## Default Value
 
 ```
 name = getName() ?? "Mike"
@@ -55,7 +65,7 @@ If ```getName()``` is falsy, "Mike" will be used, that translates as
 name = getName() ? getName () : "Mike"
 ```
 
-### Loops
+## Loops
 
 IcedTea has several loop flavours, ```while``` and ```for``` beeing the most
 common ones.
@@ -86,7 +96,7 @@ for i in myData
 end
 ```
 
-### Concatenation
+## Concatenation
 
 The concatenation operator is ```&```.
 
@@ -94,7 +104,7 @@ The concatenation operator is ```&```.
 echo("Hello " & name)
 ```
 
-### Arrays
+## Arrays
 
 You can create arrays with ```[]```
 Also, arrays can have initial values
@@ -115,7 +125,7 @@ item = arr[2]
 
 Arrays indeces start from 0
 
-### Multidimensional Arrays Using JSON Sytnax
+## Multidimensional Arrays Using JSON Sytnax
 
 You can create multidimensional arrays using JSON syntax
 
@@ -129,7 +139,7 @@ myArray = {
 }
 ```
 
-### Try-Catch
+## Try-Catch
 
 ```
 try
@@ -154,7 +164,7 @@ catch
 end
 ```
 
-### Functions
+## Functions
 
 Functions are created using the ```def``` keyword
 
@@ -164,7 +174,7 @@ def myFunctionName(name)
 end
 ```
 
-### Classes
+## Classes
 
 Classes include the ```@``` operator from Ruby, using that operator you can
 create instance variables and later on refer to them in a very simple and
@@ -214,7 +224,7 @@ class B < A
 end
 ```
 
-### By Reference 
+## By Reference 
 
 In PHP you can define that a variable is a reference to another by using 
 __&__, in Iced Tea, it's the same

@@ -34,4 +34,7 @@ Watches a file or a folder __not__ recursively
 ## Clean
 usage: ```tea clean input```
 
-Cleans the workspace, removing all PHP files if there's a ```.tea``` file with the same name.
+Cleans the workspace, removing all PHP files if there's a ```.tea``` file with 
+the same name. This is a __destructive__ process! There's no way to get your 
+files back using Iced Tea CLI, it's designed to help you keep your workspace
+clean if you compiled in the same folder your .tea files are.
