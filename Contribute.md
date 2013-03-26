@@ -1,0 +1,1 @@
+If you want to contribtue just submit a pull request and I'll review it as soon as possible :)
