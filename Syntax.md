@@ -217,7 +217,7 @@ end
 ### By Reference 
 
 In PHP you can define that a variable is a reference to another by using 
-```&```, in Iced Tea, it's the same
+__&__, in Iced Tea, it's the same
 
 ```
 a &= b # a is a reference to b
