@@ -8,6 +8,5 @@ Iced Tea does not aim to be used exclusively (although it's possible), it's desi
 # Index
 * Instalation
 * [Command line usage](https://github.com/gosukiwi/IcedTea/wiki/Command-Line-Usage)
-* Syntax
+* [Syntax](https://github.com/gosukiwi/IcedTea/wiki/Syntax)
 * Contribute <3
-
