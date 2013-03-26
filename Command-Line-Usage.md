@@ -1,5 +1,20 @@
 Once Iced Tea is installed, you'll be able to call it simply by typing ```tea``` into the command line.
 
+# About the CLI
+The CLI is designed to compile ```.tea``` files into ```.php``` files, but not only that, as with PHP, only the code inside ```<?tea``` and ```?>``` tags will be compiled, everything else will be untouced.
+
+This allows you to mix PHP and IcedTea in the same file.
+
+Example:
+```
+<h1>Hello 
+<?tea
+name = _GET['name'] ?? 'User'
+echo(name)
+?>
+</h1>
+```
+
 # Commands
 It's really easy to use Iced Tea's CLI, right now it only has three commands
 * compile
