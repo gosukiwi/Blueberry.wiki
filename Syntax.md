@@ -15,13 +15,13 @@ You can also use ```switch```
 ```
 switch someVariable
   when "mike"
-    echo('Hello, Mike!')
+    echo("Hello, Mike!")
   when "john"
-    echo('Hello, John!')
+    echo("Hello, John!")
   when "annie", "marceline"
-    echo('Hai gals')
+    echo("Hai gals")
   else
-    echo('Hello, World!')
+    echo("Hello, World!")
 end
 ```
 
@@ -40,19 +40,19 @@ myValue = not myVariable
 ### Ternary Operator
 
 ```
-title = age > 18 ? 'Mister' : 'Boy'
+title = age > 18 ? "Mister" : "Boy"
 ```
 
 ### Default Value
 
 ```
-name = getName() ?? 'Mike'
+name = getName() ?? "Mike"
 ```
 
-If ```getName()``` is falsy, 'Mike' will be used, that translates as
+If ```getName()``` is falsy, "Mike" will be used, that translates as
 
 ```
-name = getName() ? getName () : 'Mike'
+name = getName() ? getName () : "Mike"
 ```
 
 ### Loops
@@ -62,10 +62,10 @@ common ones.
 
 ```
 while someFunctionReturnsTrue()
-    echo('Hello, World!')
+    echo("Hello, World!")
 end
 
-# The for is very similar to ruby's :)
+# The for is very similar to ruby"s :)
 for i in (0..10)
     echo(i)
 end
@@ -91,7 +91,7 @@ end
 The concatenation operator is ```&```.
 
 ```
-echo('Hello ' & name)
+echo("Hello " & name)
 ```
 
 ### Arrays
@@ -121,10 +121,10 @@ You can create multidimensional arrays using JSON syntax
 
 ```
 myArray = {
-    'name': 'John',
-    'age': getAge(),
-    'more_data': {
-        'married': false
+    "name": "John",
+    "age": getAge(),
+    "more_data": {
+        "married": false
     }
 }
 ```
@@ -147,8 +147,8 @@ Of course you can omit the ```finally``` and the catch argument
 try
   someCodeHere()
 catch
-  # When you don't include an argument identifier, "ex" is used
-  # Nevertheless, most of the time you don't include one it's because you wont
+  # When you don"t include an argument identifier, "ex" is used
+  # Nevertheless, most of the time you don"t include one it"s because you wont
   # use it.
   echo(ex.getMessage())
 end
@@ -178,18 +178,18 @@ class Human
   @age = 18
 
   def __construct(name)
-    # this is the class' constructor
+    # this is the class" constructor
     @name = name
   end
 
   def greet
-    echo("Hi! I'm " & @name)
+    echo("Hi! I"m " & @name)
   end
 end
 
 mike = new Human()
 mike.greet()
-echo('Mike is ' & mike.age & ' years old.')
+echo("Mike is " & mike.age & " years old.")
 ```
 
 You can also use access modifiers
