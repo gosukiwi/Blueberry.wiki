@@ -8,7 +8,7 @@ is a multiline
 comment */
 ```
 
-## Primitives
+## Data Types
 ```
 number = 1
 number = 1.2 # floating point number
