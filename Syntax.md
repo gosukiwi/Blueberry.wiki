@@ -16,6 +16,7 @@ str = 'my string'
 str = "another string! :)"
 sym = :my_symbol # it's basically just an string but can only have [a-zA-Z_] characters
 nothing = nil # equivalent to PHP's null
+obj = new MyClass() # instantiate an object
 ```
 
 ## Variables 
