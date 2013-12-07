@@ -12,8 +12,7 @@ comment */
 ```
 number = 1
 number = 1.2 # floating point number
-str = 'my string'
-str = "another string! :)"
+str = "my string"
 sym = :my_symbol # it's basically just an string but can only have [a-zA-Z_] characters
 nothing = nil # equivalent to PHP's null
 obj = new MyClass() # instantiate an object
@@ -23,7 +22,7 @@ obj = new MyClass() # instantiate an object
 You can assign values to variables just by using ```=```.
 
 ```
-my_variable_name = 'my value'
+my_variable_name = "my value"
 ```
 
 ## Conditionals
