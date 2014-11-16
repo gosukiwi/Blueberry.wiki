@@ -92,7 +92,7 @@ while someFunctionReturnsTrue()
     echo("Hello, World!")
 end
 
-# The for is very similar to ruby"s :)
+# The for is very similar to ruby's :)
 for i in (0..10)
     echo(i)
 end
@@ -140,7 +140,7 @@ To get the array item at a given index is the same as PHP
 item = arr[2]
 ```
 
-Arrays indeces start from 0
+Arrays indices start from 0
 
 ## Multidimensional Arrays Using JSON Sytnax
 
@@ -174,7 +174,7 @@ Of course you can omit the ```finally``` and the catch argument
 try
   someCodeHere()
 catch
-  # When you don"t include an argument identifier, "ex" is used
+  # When you don't include an argument identifier, "ex" is used
   # Nevertheless, most of the time you don"t include one it"s because you wont
   # use it.
   echo(ex.getMessage())
@@ -205,12 +205,12 @@ class Human
   @age = 18
 
   def __construct(name)
-    # this is the class" constructor
+    # this is the class's constructor
     @name = name
   end
 
   def greet
-    echo("Hi! I"m " & @name)
+    echo("Hi! I'm " & @name)
   end
 end
 
