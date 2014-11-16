@@ -1,5 +1,5 @@
 ## Comments
-Comments in Iced Tea can be one liners and multiline
+Comments in Blueberry can be one liners and multiline
 
 ```
 # this is a single line comment
@@ -84,7 +84,7 @@ name = getName() ? getName () : "Mike"
 
 ## Loops
 
-IcedTea has several loop flavours, ```while``` and ```for``` beeing the most
+Blueberry has several loop flavours, ```while``` and ```for``` beeing the most
 common ones.
 
 ```
@@ -244,7 +244,7 @@ end
 ## By Reference 
 
 In PHP you can define that a variable is a reference to another by using 
-__&__, in Iced Tea, it's the same
+__&__, in Blueberry, it's the same
 
 ```
 a &= b # a is a reference to b
