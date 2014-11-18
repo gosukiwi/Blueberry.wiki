@@ -73,7 +73,7 @@ title = age > 18 ? "Mister" : "Boy"
 ## Default Value
 
 ```
-name = getName() ?? "Mike"
+name = getName() ?: "Mike"
 ```
 
 If ```getName()``` is falsy, "Mike" will be used, that translates as
