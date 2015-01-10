@@ -181,6 +181,13 @@ catch
 end
 ```
 
+## List Comprehensions
+You can use CoffeeScript-style list comprehensions to make your life easier.
+
+```
+a = [2 * 1 for i in (1..10) where i % 2 == 0] 
+```
+
 ## Functions
 
 Functions are created using the ```def``` keyword
