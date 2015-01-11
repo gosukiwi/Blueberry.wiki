@@ -1,6 +1,6 @@
 Once Blueberry is installed, you'll be able to call it simply by typing ```tea``` into the command line.
 
-# About the CLI
+## About the CLI
 The CLI is designed to compile ```.bb``` files into ```.php``` files, but not only that, as with PHP, only the code inside ```<?bb``` and ```?>``` tags will be compiled, everything else will be untouced.
 
 This allows you to mix PHP and Blueberry in the same file.
