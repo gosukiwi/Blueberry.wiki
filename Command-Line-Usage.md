@@ -15,7 +15,7 @@ echo(name)
 </h1>
 ```
 
-# Commands
+## Commands
 It's really easy to use Blueberry's CLI, right now it only has three commands
 * compile
 * watch
