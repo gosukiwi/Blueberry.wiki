@@ -29,7 +29,7 @@ Compiles a file or a folder recursively
 ## Watch
 usage: ```bb watch input [output]```
 
-Watches a file or a folder __not__ recursively
+Watches a file or a folder recursively.
 
 ## Clean
 usage: ```bb clean input```
