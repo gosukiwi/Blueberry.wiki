@@ -189,7 +189,6 @@ a = [2 * 1 for i in (1..10) where i % 2 == 0]
 ```
 
 ## Functions
-
 Functions are created using the ```def``` keyword
 
 ```
@@ -197,6 +196,52 @@ def myFunctionName(name)
   return "Hello" & name
 end
 ```
+
+## Closures
+Closures are anonymous functions. They can be defined as follows:
+
+```
+a = (i) -> 2*i
+```
+
+That will compile to 
+
+```
+$a = function ($i) { return 2*$i; }
+```
+
+You can also specify a block instead of an expression for the closure body:
+
+```
+a = (i) -> do
+  b = 2
+  callSomething()
+  return f(b)
+end
+```
+
+Closures automatically use the variables defined in the parent context:
+
+```
+a = 1
+b = () -> a + 1
+```
+
+Will compile to
+
+```
+$a = 1;
+$b = function () use ($a) { return $a + 1; };
+```
+
+If you don't want to include the whole scope you can manually specify it
+
+```
+a = 1
+b = () use (a) -> a + 1
+```
+
+The plan is to eventually check for the closure body and include only the variables it uses. So feel free to work on that and submit a pull request!
 
 ## Classes
 
