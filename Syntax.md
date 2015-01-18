@@ -271,21 +271,24 @@ mike.greet()
 echo("Mike is " & mike.age & " years old.")
 ```
 
-You can also use access modifiers
+Access modifiers are similar to Ruby. 
 
 ```
 class MyClass
-  private @name
+  private 
+  
+  # private attribute
+  @foo
 
-  protected def getName()
-    return @name
+  def bar()
+    return @foo
   end
 end
 ```
 
 If no access modifier is used, ```public``` is used.
 
-Inheritance is done Ruby-Style
+Inheritance is done Ruby-style too.
 
 ```
 class B < A
